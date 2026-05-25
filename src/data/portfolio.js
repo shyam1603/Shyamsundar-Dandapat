@@ -6,8 +6,8 @@ export const personal = {
   location: 'Kolkata, West Bengal, India',
   email: 'shyam801se@gmail.com',
   phone: '+91 7319398137',
-  github: 'https://github.com/shyamsundar',
-  linkedin: 'https://linkedin.com/in/shyamsundar',
+  github: 'https://github.com/shyam1603',
+  linkedin: 'https://www.linkedin.com/in/shyam-sundar-dandapat-1941a7259/',
   summary:
     'Motivated and detail-oriented BCA student at Narula Institute of Technology with hands-on experience in Python development, software engineering, and technical project building. Recently completed an internship focused on Satellite Software Data Handling & Analysis under ISRO-sponsored research initiatives related to Chandrayaan-2 and Gaganyaan. Passionate about AI, cybersecurity, data analysis, and full-stack development with a strong problem-solving mindset.',
 }
@@ -17,12 +17,18 @@ export const education = {
   university: 'MAKAUT University',
   degree: 'Bachelor of Computer Applications (BCA)',
   graduation: 'Expected 2027',
+  graduationYear: '2027',
   coursework: [
     'Data Structures & Algorithms',
     'DBMS',
     'Operating Systems',
     'Python Programming',
     'Web Development',
+    'AI/ML',
+    'Cybersecurity',
+    'Java Programming',
+    'Continuous Learning',
+    'Research',
   ],
 }
 
@@ -76,9 +82,9 @@ export const projects = [
 export const skills = {
   languages: ['Python', 'C', 'Java', 'JavaScript', 'SQL'],
   web: ['HTML', 'CSS', 'JavaScript', 'Responsive Design'],
-  core: ['Data Structures & Algorithms', 'DBMS', 'Operating Systems', 'Computer Networks'],
+  core: ['Data Structures & Algorithms', 'DBMS', 'Operating Systems', 'Linux'],
   tools: ['Git', 'GitHub', 'Linux', 'VS Code'],
-  interests: ['Artificial Intelligence', 'Cybersecurity', 'Software Development', 'Data Analysis'],
+  interests: ['Artificial Intelligence', 'Cybersecurity',],
 }
 
 export const softSkills = [

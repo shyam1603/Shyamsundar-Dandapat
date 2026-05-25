@@ -1,5 +1,5 @@
 import { ArrowDown, Github, Linkedin, Mail, MapPin, Rocket, Satellite } from 'lucide-react'
-import { personal } from '../data/portfolio'
+import { personal, education } from '../data/portfolio'
 import './Hero.css'
 
 export default function Hero() {
@@ -75,7 +75,7 @@ export default function Hero() {
           </div>
           <div className="stat-divider" />
           <div className="stat">
-            <span className="stat-num">2026</span>
+            <span className="stat-num">{education.graduationYear}</span>
             <span className="stat-label">BCA Graduate</span>
           </div>
         </div>
